@@ -1,15 +1,15 @@
 schema_version: 1
 
 context:
-  version: "0.12.0"
+  version: "0.13.0"
 
 package:
   name: rucio-mcp
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/b9/b4/01524e7a426856463800e4dc3ef796ec219e410f8912982b24e5d84b0a79/rucio_mcp-${{ version }}.tar.gz
-  sha256: 81228e9b35953fbca5c0126e1e738fff1c3a741e015f5cc90463da494ab0bd01
+  url: https://files.pythonhosted.org/packages/74/ed/318d4143cda969023191592982b261e317fb2c713acafff3d6e9ff1d5d5d/rucio_mcp-${{ version }}.tar.gz
+  sha256: d85d5b2f6e2fdbaefe09fb340406a51e8e94175648ba8d6720b8eb7d614706ba
 
 build:
   number: 0
